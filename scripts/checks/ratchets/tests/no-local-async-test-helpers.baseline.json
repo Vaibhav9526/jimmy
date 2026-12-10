@@ -1,5 +1,0 @@
-{
-  "apps/web/src/lib/auth/session-change.test.tsx": 1,
-  "packages/logging/src/hono.test.ts": 1,
-  "packages/logging/src/logger.test.ts": 1
-}
