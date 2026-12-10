@@ -1,0 +1,72 @@
+.deepsec/
+node_modules
+__pycache__/
+*.py[cod]
+.turbo
+dist
+build
+coverage
+.playwright-report
+.playwright-cli
+test-results
+playwright-report
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+data
+apps/**/data
+.tmp
+.DS_Store
+apps/web/dist
+apps/web/server-dist
+packages/db/src/generated
+*.log
+.vercel
+.cache
+/artifacts/
+!packages/contracts/src/artifacts
+backups
+test-report
+verify-report
+.deploy.lock
+.last-deployed-revision
+design/
+PRODUCT_PLAN.md
+
+# Lingui compiled catalogs
+packages/i18n/locales/**/*.mjs
+packages/i18n/locales/**/*.js
+# Every string in the source, extracted before each production build
+packages/i18n/locales/messages.pot
+apps/web/scripts/msgids.json
+
+# Downloaded embedded computer screen SDK files
+apps/web/public/computer-screen/*.js
+apps/web/public/computer-screen/sdk/
+
+# Local tooling
+.mcp.json
+/.jimmy-dev-branches/
+/.pnpm-store/
+
+# Local coding-agent instructions and settings
+/AGENT.md
+/AGENTS.md
+/CLAUDE.md
+/CLAUDE.local.md
+/GEMINI.md
+/.claude/
+/.codex/
+/.cursor/
+
+# Local screenshots, demo recordings, and archives
+/screenshots/
+/recordings/
+/demo-assets/
+/*.mp4
+/*.mov
+/*.webm
+/*.zip
+/*.tar.gz
+

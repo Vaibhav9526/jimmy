@@ -1,0 +1,47 @@
+{
+  "name": "jimmy",
+  "private": true,
+  "type": "module",
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "packageManager": "pnpm@12.18.0",
+  "engines": {
+    "node": "^24.15.0 || >=26.0.0"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/start.mjs",
+    "build": "turbo build",
+    "check": "turbo check",
+    "lint": "biome check .",
+    "checks": "node --test scripts/checks/*.test.mjs",
+    "prepare": "husky",
+    "verify": "pnpm lint && pnpm check && pnpm checks && pnpm test",
+    "format": "biome check --write .",
+    "db:generate": "pnpm --filter @jimmy/db generate",
+    "db:migrate": "pnpm --filter @jimmy/api db:migrate",
+    "test": "node --test scripts/pnpm.test.mjs && vitest run",
+    "test:coverage": "vitest run --coverage",
+    "test:integration": "tsx packages/testkit/src/cli/harness.ts --integration",
+    "test:pi": "vitest run packages/testkit/src/model-emulator.test.ts packages/testkit/src/runtime/pi-offline.test.ts",
+    "intl:extract": "lingui extract --clean",
+    "intl:compile": "lingui compile"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.6",
+    "@lingui/cli": "6.12.0",
+    "@lingui/conf": "6.12.0",
+    "@lingui/format-po": "6.12.0",
+    "@lingui/vite-plugin": "6.12.0",
+    "@types/node": "24.19.2",
+    "@vitest/coverage-v8": "5.1.0",
+    "cross-env": "10.1.0",
+    "esbuild": "0.28.2",
+    "husky": "9.1.7",
+    "tsrs": "7.1.0-beta.tsrs4",
+    "tsx": "4.23.15",
+    "turbo": "2.11.10",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  }
+}

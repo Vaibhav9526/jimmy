@@ -1,0 +1,24 @@
+import { defineConfig } from "@lingui/conf";
+import { formatter } from "@lingui/format-po";
+
+// One catalog for the web app and shared packages. Lingui finds this
+// file from either app's folder.
+export default defineConfig({
+  sourceLocale: "en",
+  locales: ["en", "hi"],
+  catalogs: [
+    {
+      path: "<rootDir>/packages/i18n/locales/{locale}/messages",
+      include: [
+        "<rootDir>/apps/web/src",
+        "<rootDir>/packages/i18n/src",
+        "<rootDir>/packages/adapters/src/models/model-provider-registry.ts",
+      ],
+      exclude: ["<rootDir>/**/locales/**", "<rootDir>/**/*.test.*", "<rootDir>/**/node_modules/**"],
+    },
+  ],
+  compileNamespace: "es",
+  // Keep file paths in `#:` origins, but drop line numbers. A shift in a large
+  // source file otherwise rewrites the same reference in every locale catalog.
+  format: formatter({ lineNumbers: false }),
+});

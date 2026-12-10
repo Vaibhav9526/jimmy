@@ -1,0 +1,2 @@
+# The repository rules are quick; the full typecheck and tests run in CI.
+pnpm lint && pnpm checks

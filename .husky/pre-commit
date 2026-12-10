@@ -1,0 +1,2 @@
+# Lint and format only the files being committed. Fast, and it stops warnings from reaching main.
+pnpm exec biome check --staged --no-errors-on-unmatched --error-on-warnings

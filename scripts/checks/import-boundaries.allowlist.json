@@ -1,0 +1,35 @@
+{
+  "app": [],
+  "relative": [
+    "apps/api/src/auth/desktop-host-choice.postgres.test.ts -> ../../../../packages/testkit/src/index.js",
+    "apps/api/src/auth/request-auth-queries.postgres.test.ts -> ../../../../packages/testkit/src/index.js",
+    "apps/api/src/auth/user-device-pair-limit.postgres.test.ts -> ../../../../packages/testkit/src/index.js",
+    "apps/api/src/auth/user-device-sessions.postgres.test.ts -> ../../../../packages/testkit/src/index.js",
+    "apps/api/src/bots/credential-providers.test.ts -> ../../../../packages/adapters/src/credential-providers/external-login-use.test-support.js",
+    "apps/api/src/http/health.test.ts -> ../../../../packages/adapters/src/secrets/secret-store-fake.js",
+    "apps/api/src/router-test-support.ts -> ../../../packages/adapters/src/models/model-roles.test-support.js",
+    "apps/api/src/webhooks/webhook.test.ts -> ../../../../packages/adapters/src/secrets/secret-store-fake.js",
+    "apps/web/vite.config.ts -> ../../packages/logging/src/env.ts",
+    "packages/testkit/src/cli/process.ts -> ../../../../scripts/pnpm.mjs",
+    "packages/testkit/src/history/history-compaction-pi.test.ts -> ../../../adapters/src/runtime/context/history-compaction.js",
+    "packages/testkit/src/history/history-context.test.ts -> ../../../adapters/src/runtime/context/context-selection.js",
+    "packages/testkit/src/runtime/executor-turn-checkpoint.test.ts -> ../../../adapters/src/computers/computer-lifecycle.js",
+    "packages/testkit/src/runtime/executor-turn-checkpoint.test.ts -> ../../../adapters/src/runs/executor/executor.js",
+    "packages/testkit/src/runtime/executor-turn-checkpoint.test.ts -> ../../../adapters/src/runtime/pi/pi-runtime.js",
+    "packages/testkit/src/runtime/pi-offline-effect-scope.test.ts -> ../../../adapters/src/runs/lifecycle/run-effects.js",
+    "packages/testkit/src/runtime/pi-offline-effect-scope.test.ts -> ../../../adapters/src/tools/builtin.tool-definition.js",
+    "packages/testkit/src/runtime/pi-offline.test.ts -> ../../../adapters/src/runtime/context/context-selection.js",
+    "packages/testkit/src/runtime/pi-runtime-checkpoint.test.ts -> ../../../adapters/src/approvals/approval-ask.js",
+    "packages/testkit/src/runtime/pi-runtime-checkpoint.test.ts -> ../../../adapters/src/approvals/approval-effect.js",
+    "packages/testkit/src/runtime/pi-runtime-checkpoint.test.ts -> ../../../adapters/src/runs/turn/turn-checkpoint.js",
+    "packages/testkit/src/runtime/pi-runtime-checkpoint.test.ts -> ../../../adapters/src/runtime/pi/pi-runtime.js",
+    "packages/testkit/src/runtime/pi-runtime-checkpoint.test.ts -> ../../../adapters/src/tools/builtin.tool-definition.js",
+    "scripts/agent-import-defaults.mjs -> ../packages/core/src/agent-import/stock.ts",
+    "scripts/build-server.mjs -> ../packages/core/src/node/prompt-source-version.ts",
+    "scripts/build-server.mjs -> ../packages/page-kit/src/runtime-build.ts"
+  ],
+  "server": [],
+  "vendor": [
+    "packages/adapters/src/providers/voice/openai-compatible/openai-compatible-voice.ts -> ../openai/openai-voice.js"
+  ]
+}

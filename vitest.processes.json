@@ -1,0 +1,5 @@
+[
+  "packages/adapters/src/mcp/mcp-package-installer.test.ts",
+  "packages/adapters/src/runtime/acp/acp-runtime.test.ts",
+  "packages/logging/src/redaction.test.ts"
+]
